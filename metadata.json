@@ -1,0 +1,6 @@
+{
+  "name": "FM Audio — Global FM",
+  "description": "Global 10–15 minute audio storytelling platform with AI Story Guide, unlimited coin ads, creator publishing, and multi-language playback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

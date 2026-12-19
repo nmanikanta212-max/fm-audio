@@ -1,0 +1,140 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #c4c0ff;
+  --color-on-primary: #2200a3;
+  --color-primary-container: #5b4bff;
+  --color-on-primary-container: #ede9ff;
+  --color-secondary: #a2e7ff;
+  --color-on-secondary: #003642;
+  --color-secondary-container: #00d2fd;
+  --color-on-secondary-container: #005669;
+  --color-tertiary: #ffb0c9;
+  --color-on-tertiary: #640034;
+  --color-tertiary-container: #cf0072;
+  --color-on-tertiary-container: #ffe5eb;
+  --color-error: #ffb4ab;
+  --color-on-error: #690005;
+  --color-error-container: #93000a;
+  --color-on-error-container: #ffdad6;
+  --color-background: #0f1222;
+  --color-on-background: #e0e1f7;
+  --color-surface: #0f1222;
+  --color-surface-dim: #0f1222;
+  --color-surface-bright: #353849;
+  --color-surface-container-lowest: #0a0d1c;
+  --color-surface-container-low: #181b2a;
+  --color-surface-container: #1c1f2e;
+  --color-surface-container-high: #262939;
+  --color-surface-container-highest: #313444;
+  --color-on-surface: #e0e1f7;
+  --color-surface-variant: #464556;
+  --color-on-surface-variant: #c7c4d9;
+  --color-outline: #918ea2;
+  --color-outline-variant: #464556;
+  --color-inverse-surface: #e0e1f7;
+  --color-inverse-on-surface: #2d2f40;
+  --color-inverse-primary: #4e3bf3;
+  --color-amber-coin: #ffb800;
+  --color-on-amber-coin: #2a1a00;
+  --color-success: #34d399;
+  --color-on-success: #00291b;
+
+  --font-display: "Radio Canada Big", system-ui, sans-serif;
+  --font-headline: "Radio Canada Big", system-ui, sans-serif;
+  --font-title: "Radio Canada Big", system-ui, sans-serif;
+  --font-body: "Alata", system-ui, sans-serif;
+  --font-label: "Alata", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-page-margin: 16px;
+}
+
+@layer base {
+  html {
+    background-color: #0f1222;
+    color: #e0e1f7;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #0f1222;
+    color: #e0e1f7;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  /* Subtle dark scrollbars for horizontal chip rows and desktop feeds */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #353849;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #464556;
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes eq-bar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar-1 {
+  animation: eq-bar 0.72s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.eq-bar-2 {
+  animation: eq-bar 0.94s cubic-bezier(0.16, 1, 0.3, 1) infinite 0.18s;
+}
+
+.eq-bar-3 {
+  animation: eq-bar 0.68s cubic-bezier(0.16, 1, 0.3, 1) infinite 0.34s;
+}
+
+.eq-bar-4 {
+  animation: eq-bar 0.85s cubic-bezier(0.16, 1, 0.3, 1) infinite 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eq-bar-1,
+  .eq-bar-2,
+  .eq-bar-3,
+  .eq-bar-4 {
+    animation: none;
+    transform: scaleY(0.65);
+  }
+}

@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FM Audio — Home (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8a520e884665b04c===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#C4C0FF',
+        'on-primary': '#2200A3',
+        'primary-container': '#5B4BFF',
+        'on-primary-container': '#EDE9FF',
+        'secondary': '#A2E7FF',
+        'on-secondary': '#003642',
+        'secondary-container': '#00D2FD',
+        'on-secondary-container': '#005669',
+        'tertiary': '#FFB0C9',
+        'on-tertiary': '#640034',
+        'tertiary-container': '#CF0072',
+        'on-tertiary-container': '#FFE5EB',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0F1222',
+        'on-background': '#E0E1F7',
+        'surface': '#0F1222',
+        'surface-dim': '#0F1222',
+        'surface-bright': '#353849',
+        'surface-container-lowest': '#0A0D1C',
+        'surface-container-low': '#181B2A',
+        'surface-container': '#1C1F2E',
+        'surface-container-high': '#262939',
+        'surface-container-highest': '#313444',
+        'on-surface': '#E0E1F7',
+        'surface-variant': '#464556',
+        'on-surface-variant': '#C7C4D9',
+        'outline': '#918EA2',
+        'outline-variant': '#464556',
+        'inverse-surface': '#E0E1F7',
+        'inverse-on-surface': '#2D2F40',
+        'inverse-primary': '#4E3BF3',
+        'amber-coin': '#FFB800',
+        'on-amber-coin': '#2A1A00',
+        'success': '#34D399',
+        'on-success': '#00291B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-[390px] mx-auto bg-surface">
+
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <a href="../home-mobile/HomeMobile.html" class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvUwp4eiZSyQpCAnh8cbG3uiSVE2DGQUwAe-vtA0H2duAxM8YBOjHjulYxATe0SAC50QZQH4k1s89IGY9MK_bQ8lOO8pAdiJa0uz4uuRuKbFzjDM0GKa1R1nr5xD6PoLnxQJ9zV_6xJBAGJIx6OmOb2yOA87yDi3YTBQM3uLzQN35T9P85HNm7t5SRi8Rz0jcrWbS3O4adVjPxrbCaMKoB4YDQ7JjIwrQ2MSQCC-teImLKZ8r2oauqEg" alt="FM Audio Logo" class="w-9 h-9 rounded-md object-cover" data-stitch-original-src="b9c796509b8906dc===../../uploads/77700599-1375-4196-903e-379612d04dd4-2f98ab.webp">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">FM AUDIO</span>
+          <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Global FM</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-gutter-xs">
+        <a href="../coins-ads-mobile/CoinsAdsMobile.html" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-amber-coin">
+          <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">monetization_on</span>
+          <span class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">1,450</span>
+        </a>
+        <a href="../menu-profile-mobile/MenuProfileMobile.html" class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface">
+          <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">translate</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">EN</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-40 flex flex-col gap-gutter-lg">
+
+      <!-- Global Search Bar -->
+      <section aria-label="Search stories">
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-full rounded-full bg-surface-container-low border border-outline-variant focus-within:border-secondary focus-within:ring-1 focus-within:ring-secondary">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant pl-gutter-md pointer-events-none" aria-hidden="true">search</span>
+          <input id="home-search-mobile" type="search" aria-label="Search stories, categories, or languages" placeholder="Search 10–15 min stories or languages..." class="w-full bg-transparent border-0 px-gutter-sm py-gutter-sm min-h-[44px] text-body-md text-on-surface placeholder:text-outline focus:ring-0 focus:outline-none">
+          <button type="submit" aria-label="Voice search" class="inline-flex items-center justify-center w-10 h-10 mr-1 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mic</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- AI Assistant Quick Banner -->
+      <section aria-label="AI Story Guide">
+        <a href="../ai-assistant-mobile/AIAssistantMobile.html" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-surface-container border border-outline-variant hover:bg-surface-container-high transition-colors duration-state-change">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ask AI Guide</span>
+              <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">3 new 12-min stories added today</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-secondary shrink-0" aria-hidden="true">chevron_right</span>
+        </a>
+      </section>
+
+      <!-- Category Filter Chips -->
+      <section aria-label="Story categories" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h1 class="font-headline text-display-lg-mobile text-on-surface" data-design-text-token="display-lg-mobile">Explore Stories</h1>
+          <span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">10–15 min</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-1" id="category-chips">
+          <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" data-category="all" type="button" aria-pressed="true" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-primary-container text-on-primary-container transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">All Stories</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="scifi" type="button" aria-pressed="false" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant hover:bg-surface-bright transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Sci-Fi &amp; Mystery</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="slice" type="button" aria-pressed="false" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant hover:bg-surface-bright transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Slice of Life</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-category="history" type="button" aria-pressed="false" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant hover:bg-surface-bright transition-colors duration-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">History &amp; Culture</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Global Broadcast -->
+      <section aria-label="Featured story" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Featured FM Pick</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm" data-design-text-token="label-sm">New Ep</span>
+        </div>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-md rounded-lg bg-surface-container border border-outline-variant">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAK8RhZpm8vSry9NMvMANkgP87idLxNuchhuAiv5kcGQ7jxT-yw8rcafGJQYR2_xBvC4b1b4Hmg44RbYfZcdLH8XNmcQJ6kvQoQIhdnDgKP3K9CV0-Pn35bOGiFS7yybbSRuJSHfPO19kLVhp38qFAJDeOfVKrmu4QBHDVCFEOFHQzV6soS_3uVgnKegD9kGxfH50vFomYNvcgxeDgf5eYjJO0L_YC3nkPCJ32KnWlQA4-_aSZXTIBMDSBu0RtxPlA" alt="Midnight Signals cover art" class="w-full h-44 object-cover rounded-md" data-stitch-original-src="5b8673f3b1891fc2===../../images/story_midnight_signals.jpg">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">Midnight Signals</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Sci-Fi &amp; Mystery · English · Ep 04</p>
+            </div>
+            <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high text-secondary font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">12 min</span>
+          </header>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            A lone shortwave operator in Reykjavik intercepts a 1974 broadcast predicting tomorrow&#39;s storm.
+          </p>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Play Episode</span>
+            </button>
+            <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save story to history" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-high text-on-surface hover:bg-surface-bright transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark_add</span>
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- Categorized 10-15 Min Episodes List -->
+      <section aria-label="Stories by category" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">10–15 Min Episodes</h2>
+          <a href="../add-story-mobile/AddStoryMobile.html" class="font-label text-label-lg text-secondary hover:underline" data-design-text-token="label-lg">+ Add Story</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm" id="story-list">
+          <article data-cat="slice" class="story-item flex items-center gap-gutter-md p-gutter-sm rounded-lg bg-surface-container border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAehdGhydmL8Na667G0RDOIkiALaR7NWmthMLP719qtOHanx7PfWJFWw3eFzmqf8V6gRnYJso8omVFdv_zW-Pa1CEgXEDt5FCp2ZqxQ1R8MPc4gKsyLh8mYa8b53zyYH2KR9ySk4PfdQd6lE1x40SydW8b_U-TCHqJ0ekaizmatX9RsJt_krWoJKkZJk31pEN2EPU3OQZYx6NjbixsGTIOICvHrUvRAJTwnCk1EGwirJ_oALLGL5slVqN4" alt="Tokyo Rain Café cover" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="e7a8446d7181f989===../../images/story_tokyo_rain.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Tokyo Rain Café</h3>
+                <span class="shrink-0 font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">14 min</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Slice of Life · Japanese</p>
+            </div>
+            <button type="button" aria-label="Play Tokyo Rain Café" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-primary-container hover:text-on-primary-container shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </button>
+          </article>
+
+          <article data-cat="history" class="story-item flex items-center gap-gutter-md p-gutter-sm rounded-lg bg-surface-container border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB23u_1pRhN5AcOQYVNUr2Zlb1u0pSs6JXPp_6FwXJ9ofzPnEWiG4cs-OpSvj1r31qCOLrAgF9lHqNOL58PCGwb-Y4ZhiQNGoFpjrPx0YUGJ-98clF4dfbjKxqF9JtkgWWd4iYKwCa8_TISJE5EP7IrlveBlIcqBy8JfG4e62h7UDoqpTflUe5OTvY9VB6Hxd5qdxQgwKfRrwqs0qiDNV51pZJs4ypxQc42FGvKmtRV3aN050_5yBf5nByA" alt="The Cairo Clockmaker cover" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="94731a146a966c63===../../images/story_cairo_clock.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">The Cairo Clockmaker</h3>
+                <span class="shrink-0 font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">11 min</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">History &amp; Culture · Arabic</p>
+            </div>
+            <button type="button" aria-label="Play The Cairo Clockmaker" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-primary-container hover:text-on-primary-container shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </button>
+          </article>
+
+          <article data-cat="scifi" class="story-item flex items-center gap-gutter-md p-gutter-sm rounded-lg bg-surface-container border border-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHJ7GnsTrEJqcuywEPTz0FwPjkiHn52U4Nt5MerpzyxMaSaLLGk854RPbrpe2y0TstJQ9nXZFUmnwI0N4lhCxjeittw9n3WFWCzANt_kAFk9hETMBgHqxjGdVJhjOo9hi_HauPgHQD-Cuw50DldM1l4CqtTqwRsD99gPrwx01inqJUGxk4T1W4Ztipu4X8OZuvVyHuwbYLOa8NXMVltCD2lhGIXlKitjLU034iXY8hO519f5E407SYEI7uPB8" alt="Orbital Station 9 cover" class="w-16 h-16 rounded-md object-cover shrink-0" data-stitch-original-src="6b7be296cc705ff4===../../images/story_global_studio.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <h3 class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Orbital Station 9</h3>
+                <span class="shrink-0 font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">15 min</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant truncate" data-design-text-token="body-md">Sci-Fi &amp; Mystery · Spanish</p>
+            </div>
+            <button type="button" aria-label="Play Orbital Station 9" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface hover:bg-primary-container hover:text-on-primary-container shrink-0 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <!-- Unlimited Ads Coin Banner -->
+      <section aria-label="Earn unlimited coins">
+        <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant">
+          <div class="flex flex-col gap-1">
+            <span class="font-title text-title-md text-amber-coin" data-design-text-token="title-md">Unlimited Coin Ads</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Watch short ads anytime · No daily cap</span>
+          </div>
+          <a href="../coins-ads-mobile/CoinsAdsMobile.html" class="shrink-0 px-gutter-md py-gutter-sm rounded-full bg-amber-coin text-on-amber-coin font-label text-label-lg" data-design-text-token="label-lg">Earn +25</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Sticky Mini-Player + Navigation Dock -->
+    <div class="fixed bottom-0 left-0 right-0 max-w-[390px] mx-auto z-30 bg-surface-container-highest border-t border-outline-variant">
+      <!-- Mini Player -->
+      <div class="px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm border-b border-outline-variant">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAK8RhZpm8vSry9NMvMANkgP87idLxNuchhuAiv5kcGQ7jxT-yw8rcafGJQYR2_xBvC4b1b4Hmg44RbYfZcdLH8XNmcQJ6kvQoQIhdnDgKP3K9CV0-Pn35bOGiFS7yybbSRuJSHfPO19kLVhp38qFAJDeOfVKrmu4QBHDVCFEOFHQzV6soS_3uVgnKegD9kGxfH50vFomYNvcgxeDgf5eYjJO0L_YC3nkPCJ32KnWlQA4-_aSZXTIBMDSBu0RtxPlA" alt="Now playing" class="w-10 h-10 rounded-sm object-cover shrink-0" data-stitch-original-src="5b8673f3b1891fc2===../../images/story_midnight_signals.jpg">
+          <div class="min-w-0 flex flex-col">
+            <span class="font-title text-title-md text-on-surface truncate" data-design-text-token="title-md">Midnight Signals</span>
+            <span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">06:18 / 12:00</span>
+          </div>
+        </div>
+        <button id="mini-play-btn" type="button" aria-label="Pause Midnight Signals" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary-container text-on-primary-container shrink-0">
+          <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pause</span>
+        </button>
+      </div>
+      <!-- 5-Tab Bottom Navigation -->
+      <nav aria-label="Primary navigation" class="grid grid-cols-5 px-gutter-xs py-gutter-xs bg-surface-container-lowest">
+        <a href="../home-mobile/HomeMobile.html" aria-current="page" class="flex flex-col items-center justify-center gap-1 py-1 text-secondary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+        <a href="../ai-assistant-mobile/AIAssistantMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">AI Guide</span>
+        </a>
+        <a href="../coins-ads-mobile/CoinsAdsMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">monetization_on</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Coins</span>
+        </a>
+        <a href="../add-story-mobile/AddStoryMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add_circle</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Add Story</span>
+        </a>
+        <a href="../menu-profile-mobile/MenuProfileMobile.html" class="flex flex-col items-center justify-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+        </a>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.category-chip');
+      var items = document.querySelectorAll('.story-item');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var cat = chip.getAttribute('data-category');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant hover:bg-surface-bright transition-colors duration-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-primary-container text-on-primary-container transition-colors duration-state-change';
+          items.forEach(function (item) {
+            if (cat === 'all' || item.getAttribute('data-cat') === cat) {
+              item.removeAttribute('hidden');
+            } else {
+              item.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      var playBtn = document.getElementById('mini-play-btn');
+      if (playBtn) {
+        playBtn.addEventListener('click', function () {
+          var icon = playBtn.querySelector('.material-symbols-outlined');
+          if (icon.textContent.trim() === 'pause') {
+            icon.textContent = 'play_arrow';
+            playBtn.setAttribute('aria-label', 'Play Midnight Signals');
+          } else {
+            icon.textContent = 'pause';
+            playBtn.setAttribute('aria-label', 'Pause Midnight Signals');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
